@@ -1,0 +1,59 @@
+.aboutdev-page {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 50px;
+    min-height: 100vh;
+    /* background: linear-gradient(135deg, #6366f1, #f15120, #e23e33); */
+    background-size: 100% 100%;
+    /* animation: gradientShift 12s ease infinite; */
+    font-family: "Poppins", sans-serif;
+  }
+  
+  .aboutdev-card {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 40px;
+    border-radius: 20px;
+    max-width: 700px;
+    /* min-width: 600px; */
+    text-align: center;
+    box-shadow: 20px 80px 100px rgba(0,0,0,0.3);
+    backdrop-filter: blur(10px);
+    color: white;
+  }
+  
+  .dev-image {
+    width: 230px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 100%;
+    border: 3px solid white;
+    margin-bottom: 20px;
+  }
+  
+  .aboutdev-card h2 {
+    font-size: 2rem;
+    margin-bottom: 25px;
+  }
+  
+  .aboutdev-card p {
+    font-size: 1.25rem;
+    margin-bottom: 18px;
+    line-height: 1.8;
+    text-align: justify;
+  }
+  
+  .signature {
+    font-style: italic;
+    opacity: 0.8;
+    margin-top: 10px;
+  }
+  
+  /* Background animation */
+  /* @keyframes gradientShift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  } */
+  
+

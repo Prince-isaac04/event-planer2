@@ -1,0 +1,272 @@
+
+ /* General Page Styling */
+ body {
+    /* background: #f3f4f6; */
+    margin:10px;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    overflow: hidden; 
+  }
+
+  body::before {
+    content: "";
+    position: fixed; /* cover the entire viewport */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-image: url('/src/assets/bg2.jpg');
+    background-size: cover;
+    background-position: center;
+    filter: blur(15px);
+    z-index: -1; /* behind all content */
+  }
+  
+  .tasks-page {
+    max-width: 100%;
+    /* min-height: 60vh; */
+    /* min-height: 70%vh; */
+    margin: 10px auto;
+    background-color: rgba(250, 246, 246, 0.5);
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0px 0px 10px rgba(0,0,0,0.05);
+
+  }
+  .tasks-page-scroll{
+      max-height: 70vh;      
+      overflow-y: auto;      
+      overflow-x: hidden;     
+      padding-right: 10px;    
+  }
+  .tasks-page-scroll::-webkit-scrollbar {
+    width: 5px;
+  }
+  
+  /* ===========================
+     ADD TASK SECTION
+  =========================== */
+  .add {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 25px;
+  }
+  
+  .add input,
+  .add select {
+    flex: 1;
+    padding: 12px;
+    border-radius: 15px;
+    border: 1px solid #ad0a77;
+    font-size: 14px;
+    background-color: rgb(253, 248, 241);
+    color: rgb(5, 7, 7);
+    min-width: 400px;
+    max-width: 600px;
+  }
+  
+  .add input:focus,
+  .add select:focus {
+    border-color: #6366f1;
+    outline: none;
+    box-shadow: 0 0 6px #6366f133;
+  }
+  .add button {
+    display: block;
+    padding: 12px;
+    border-radius: 15px;
+    /* border: 1px solid #ad0a77; */
+    font-size: 14px;
+    background: #6366f1;
+    color: rgb(224, 242, 245);
+    width: 400px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+  }
+  .button-wrapper {
+    width: 100%;
+    display: flex;
+    justify-content: center; /* centers horizontally */
+  }
+
+  .add input:hover{
+    background-color: rgb(18, 15, 192);
+
+  }
+  
+  .add button:hover {
+    background: #be2b06;
+  } 
+  
+  /* ===========================
+         SUMMARY
+  =========================== */
+   .summary {
+    background: #bdcaf5;
+    padding: 12px 18px;
+    border-left: 10px solid #6366f1;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-weight: 600;
+  }
+  
+  /* ===========================
+           FILTERS
+  =========================== */
+     .filters {
+    display: flex;
+    gap: 12px;
+    margin: 15px 0;
+  }
+  
+  .filters select {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+
+  }
+
+
+  /* Task scroolbar */
+
+  .task-scroll {
+    max-height: 350px;      /* height of scroll area */
+    overflow-y: auto;       /* enable vertical scroll */
+    overflow-x: hidden;     /* hide horizontal scroll */
+    padding-right: 10px;    /* space so text doesn’t hide under scrollbar */
+  }
+  .task-scroll::-webkit-scrollbar {
+    width: 5px;
+  }
+  .task-scroll::-webkit-scrollbar-thumb {
+    background: #070b13;
+    border-radius: 10px;
+  }
+  
+  
+  /* ===========================
+           TASK LIST
+  =========================== */
+   ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 15px;
+  }
+  
+  li {
+    background: #ffffff;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+    display: flex;
+    height: 80px;
+    justify-content: space-between;
+    margin-bottom: 14px;
+    transition: 0.2s;
+  }
+  
+  li:hover {
+    transform: translateY(-12px);
+    box-shadow: 0 4px 16px rgba(185, 36, 36, 0.9);
+  }
+  
+  /* Completed look  */
+  
+  /* Left content */
+  .left {
+    display: flex;
+    gap: 13px;
+    cursor: pointer;
+  }
+
+  
+  
+  .left strong {
+    font-size: 20px;
+  } */
+  
+  /* Chips / Labels */
+  .chip {
+    background: #79040a;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 15px;
+    margin-right: 6px;
+    display: inline-block;
+  }
+  
+  .chip:nth-child(3) { background: #dbeafe; } /* category */
+   .chip:nth-child(4) { background: #f1b1ac; } /* priority */
+     .chip:nth-child(5) { background: #fee2e2; }/* deadline */
+  
+  /* ===========================
+           BUTTONS
+  =========================== */
+  .right button {
+    padding: 8px 24px;
+    /* width: 100px; */
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-left: 8px;
+    font-size: 13px;
+    transition: 0.2s;
+  }
+  
+  .right button:nth-child(1) {
+    background: #facc15;
+  }
+  
+  .right button:nth-child(1):hover {
+    background: #eab308;
+  }
+  
+  .right button:nth-child(2) {
+    background: #ef4444;
+    color: white;
+  }
+  
+  .right button:nth-child(2):hover {
+    background: #dc2626;
+  }
+  
+  /* ===========================
+           EDIT MODE
+  =========================== */
+  .edit-task input,
+  .edit-task select {
+    padding: 7px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    margin-right: 6px;
+    width: 250px;
+  }
+  
+  .edit-task button {
+    padding: 8px 12px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 8px;
+  }
+  
+  .edit-task button:hover {
+    background: #16a34a;
+  }
+  
+  /* Responsive */
+  @media (max-width: 700px) {
+    li {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .right {
+      display: flex;
+      justify-content: flex-end;
+    }
+}
+  

@@ -1,0 +1,45 @@
+/* Make the container full height and use flex layout */
+.app-container {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh; /* full viewport height */
+  }
+  
+  /* Make main content take remaining space */
+  .app {
+    flex: 1; /* grow to fill available space */
+  }
+  
+  /* Optional styling for footer */
+  footer {
+    text-align: center;
+    padding: 5px;
+    color: rgb(254, 254, 255);
+    background: linear-gradient(135deg, #e23e33, #233eb9, #f15120);
+    font-weight: 500;
+    border-radius: 20px;
+    width: 100vw;
+    animation: blink 5s step-start infinite;
+  }
+  @keyframes blink {
+    0%, 50%, 100% { opacity: 1; }
+    25%, 75% { opacity: 0; }
+  }
+
+  /* footer {
+    text-align: center;
+    padding: 15px;
+    font-weight: 500;  
+    background: linear-gradient(135deg, #2e1f1d, #06071b, #f15120);
+    background-size: 400% 400%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: gradientMove 3s ease infinite;
+  }
+  
+  @keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  } */
+  

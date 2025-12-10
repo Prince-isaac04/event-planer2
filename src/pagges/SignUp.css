@@ -1,0 +1,90 @@
+.signup-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(135deg, #ff8a00, #e23e33, #6366f1); */
+    background-size: 400% 400%;
+    animation: gradientFlow 10s ease infinite;
+    font-family: "Poppins", sans-serif;
+  }
+/*   
+  @keyframes gradientFlow {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  } */
+  
+  .signup-box {
+    background: rgba(255, 255, 255, 0.15);
+    padding: 35px 45px;
+    width: 500px;
+    border-radius: 18px;
+    backdrop-filter: blur(8px);
+    color: black;
+    box-shadow: 20px 30px 15px rgba(2, 1, 1, 0.35);
+  }
+  
+  .signup-box h1 {
+    text-align: center;
+    margin-bottom: 60px;
+  }
+  
+  label {
+    margin-top: 12px;
+    display: block;
+    font-size: 1.2rem;
+  }
+  
+  input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+    border: 3px solid transparent;
+    margin-top: 5px;
+    margin-bottom: 12px;
+    cursor: pointer;
+  }
+  input:hover, select:hover {
+    border: 5px solid rgb(34, 4, 116);
+  }
+  
+  .password-field {
+    position: relative;
+  }
+  
+  .password-field .toggle {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+
+  
+  .signup-btn {
+    width: 100%;
+    padding: 12px;
+    background: #6366f1;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #fff;
+    font-size: 1rem;
+    margin-top: 30px;
+  }
+  
+  .signup-btn:hover {
+    background: rgb(34, 4, 116);
+  }
+  
+  .error {
+    background: rgba(255, 0, 0, 0.4);
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  

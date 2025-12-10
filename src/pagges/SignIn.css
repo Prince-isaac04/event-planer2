@@ -1,0 +1,124 @@
+.signin-page {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background: linear-gradient(135deg, #6366f1, #e23e33, #f15120); */
+    background-size: 400% 400%;
+    /* animation: bgMove 12s ease infinite; */
+    font-family: "Poppins", sans-serif;
+  }
+  
+  @keyframes bgMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+  
+  .signin-box {
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(8px);
+    padding: 60px;
+    max-width: 1000px;
+    /* width: 50%; */
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.3);
+    color: white;
+  }
+  
+  .signin-box h2 {
+    text-align: center;
+    margin-bottom: 20px;
+  }
+  
+  label {
+    font-size: 1.3rem;
+    margin: 10px 0 5px;
+    display: block;
+  }
+    
+  
+  input {
+    width: 100%;
+    padding: 15px;
+    border-radius: 8px;
+    outline: none;
+    border: 2px solid blue;
+    margin-bottom: 20px;
+  }
+  
+  .password-field {
+    position: relative;
+  }
+  
+  .password-field .toggle {
+    position: absolute;
+    right: 12px;
+    top: 12px;
+    cursor: pointer;
+    font-size: 18px;
+  }
+  
+  .signin-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background: #6366f1;
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: 0.2s;
+  }
+
+   .signin-btn:hover {
+    background: #5054d4;
+  }
+
+  p{
+      margin-top: 50px;
+  }
+  
+  .links {
+    display: flex;
+    justify-content: space-between; 
+    gap: 15px;              /* spacing between them */
+    width: 100%;
+    margin-top: 20px;
+  }
+  
+  .link-btn {
+    flex: 1;                /* makes both SAME WIDTH */
+    padding: 12px 0;        /* equal height */
+    background-color: rgba(50, 53, 235, 0.7);
+    color: white;
+    font-size: 0.9rem;
+    border-radius: 6px;
+    border: none;
+    text-align: center;
+    cursor: pointer;
+    text-decoration: none;  /* removes underline from Link */
+  
+    display: flex;          /* makes Link + button behave same */
+    justify-content: center;
+    align-items: center;
+  }
+  
+  
+
+
+  .link-btn:hover {
+    text-decoration: underline;
+    background-color: #b62b01;
+  }
+  
+  .error {
+    background: rgba(255, 0, 0, 0.4);
+    padding: 8px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    text-align: center;
+    font-size: 0.9rem;
+  }
+  

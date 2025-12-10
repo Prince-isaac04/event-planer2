@@ -1,0 +1,44 @@
+/* ===========================
+        HEADER STYLING
+=========================== */
+.header {
+  background: linear-gradient(135deg, #e23e33, #6366f1, #f15120);
+  background-size: 400% 400%;
+  padding: 40px 30px;
+  height:100%;
+  text-align: center;
+  color: white;
+  border-radius: 35px;
+  box-shadow: 0px 0px 10px 20px rgba(0, 0, 0, 0.9);
+  margin-bottom: 30px;
+  animation: gradientMove 5s ease infinite;
+}
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+ h1 {
+  font-size: 80px;
+  margin: 0;
+  font-weight: 700;
+  letter-spacing: 13epx;
+  /* opacity : 0.5; */
+}
+
+.subtitle {
+  margin-top: 10px;
+  font-size: 20px;
+  /* opacity: 0.5; */
+}
+
+/* Responsive */
+@media (max-width: 700px) {
+  .header {
+    padding: 30px 20px;
+  }
+  .header h1 {
+    font-size: 26px;
+  }
+}
